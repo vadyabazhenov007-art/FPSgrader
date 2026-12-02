@@ -83,6 +83,17 @@
 
 ---
 
+---
+
+## 🖼 Как это выглядит
+
+<p align="center">
+  <img src="docs/repo/home.png" alt="Главное меню FPSgrader" width="49%">
+  <img src="docs/repo/screenshot.png" alt="Игровой тюнинг Dota 2" width="49%">
+</p>
+
+<p align="center"><sub>Главное меню с оценкой системы · игровой тюнинг Dota 2 с пресетами</sub></p>
+
 ## ⬇️ Установка
 
 1. Скачайте **`FPSgrader-*-win-x64.zip`** со [страницы релизов](https://github.com/vadyabazhenov007-art/FPSgrader/releases/latest).
